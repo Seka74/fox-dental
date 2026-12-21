@@ -1,7 +1,9 @@
 {
-  "version": "1.15.0",
-  "mandatory": false,
-  "pageUrl": "https://seka74.github.io/fox-dental/",
-  "downloadUrl": "https://github.com/Seka74/fox-dental/releases/latest/download/FOX_Dental_Setup_v1.15.0.exe",
-  "notes": "تحديث FOX Dental v1.15.0: واجهة احترافية محدثة، خطوط Plus Jakarta Sans و Readex Pro، ورديات تلقائية مستمرة، وسكانر الموبايل بالكتابة المباشرة."
+  "version": "2.0.0",
+  "file": "FOX_Dental_Setup_v2.0.0.exe",
+  "sizeMB": 23.67,
+  "bytes": 24823888,
+  "sha256": "fa36d0db7c0bd13d41847525031128a7e71fb7c6ddee4b41805aab1865af0197",
+  "downloadUrl": "https://github.com/Seka74/fox-dental/releases/download/v2.0.0/FOX_Dental_Setup_v2.0.0.exe",
+  "updatedAt": "2026-12-21T14:29:28.142Z"
 }
